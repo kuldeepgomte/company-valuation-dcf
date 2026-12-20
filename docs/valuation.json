@@ -1,0 +1,11 @@
+{
+  "scenario": "Base",
+  "wacc": 0.11,
+  "terminal_growth": 0.03,
+  "pv_explicit": 544.9547375683923,
+  "terminal_value": 2235.244448745,
+  "pv_terminal": 1326.508786643241,
+  "enterprise_value": 1871.4635242116333,
+  "equity_value": 1771.4635242116333,
+  "per_share": 17.714635242116334
+}
